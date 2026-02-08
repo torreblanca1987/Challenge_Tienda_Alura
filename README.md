@@ -6,7 +6,7 @@ Este proyecto realiza un análisis profundo de las ventas y eficiencia operativa
 
 ## 🚀 Cómo ejecutar este proyecto
 Puedes ver el código y ejecutar el análisis directamente en Google Colab:
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](TU_LINK_DE_COLAB_AQUI)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/13ycG91HhPoDSrP9U7hNeJovc3gkrqqNO#scrollTo=RhEdWd9YUR6H)
 
 ## 🎯 Objetivo
 Identificar la tienda con menor rendimiento integral considerando:
